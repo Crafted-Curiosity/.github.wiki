@@ -16,4 +16,4 @@ If you have suggestions or contributions for our documentation, please visit our
 
 ---
 
-*Crafted Curiosity - Crafting a curious life, one experience at a time!*
+*Crafted Curiosity - Engage, Create, Transform!*
